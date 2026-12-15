@@ -1,0 +1,42 @@
+# Maven
+target/
+.mvn/wrapper/maven-wrapper.jar
+HELP.md
+${project.build.directory}/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Java
+*.class
+*.log
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Eclipse / STS
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Gradle
+build/
+
+# VS Code
+.vscode/
