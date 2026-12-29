@@ -1,4 +1,4 @@
-package com.ecommerce.ecommerce.service.auth;
+package com.ecommerce.ecommerce.dto.auth;
 
 import com.ecommerce.ecommerce.dto.usuario.UsuarioResponseDTO;
 
